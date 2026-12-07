@@ -4,8 +4,8 @@ if (!defined('SQLI_MALL')) { die('forbidden'); }
 return [
   'title' => '员工登录',
   'desc'  => '星辰OA 员工工作台登录入口。',
-  'method' => 'GET',
-  'form' => ['method' => 'GET', 'fields' => array (
+  'method' => 'POST',
+  'form' => ['method' => 'POST', 'fields' => array (
   'uname' => '账号',
   'passwd' => '密码',
 ), 'submit' => '登 录'],

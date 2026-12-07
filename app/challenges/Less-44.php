@@ -4,8 +4,8 @@ if (!defined('SQLI_MALL')) { die('forbidden'); }
 return [
   'title' => '客服工作台登录',
   'desc'  => '客服团队工作台入口（无报错回显）。',
-  'method' => 'GET',
-  'form' => ['method' => 'GET', 'fields' => array (
+  'method' => 'POST',
+  'form' => ['method' => 'POST', 'fields' => array (
   'login_user' => '账号',
   'login_password' => '密码',
 ), 'submit' => '登 录'],

@@ -4,8 +4,8 @@ if (!defined('SQLI_MALL')) { die('forbidden'); }
 return [
   'title' => '账号找回（双引号）',
   'desc'  => '账号找回验证入口（无报错回显）。',
-  'method' => 'GET',
-  'form' => ['method' => 'GET', 'fields' => array (
+  'method' => 'POST',
+  'form' => ['method' => 'POST', 'fields' => array (
   'uname' => '账号',
   'passwd' => '密码',
 ), 'submit' => '验 证'],

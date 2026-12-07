@@ -4,8 +4,8 @@ if (!defined('SQLI_MALL')) { die('forbidden'); }
 return [
   'title' => '企业邮箱登录',
   'desc'  => '企业邮箱单点登录入口，登录后不显示账号信息。',
-  'method' => 'GET',
-  'form' => ['method' => 'GET', 'fields' => array (
+  'method' => 'POST',
+  'form' => ['method' => 'POST', 'fields' => array (
   'uname' => '邮箱账号',
   'passwd' => '密码',
 ), 'submit' => '登 录'],

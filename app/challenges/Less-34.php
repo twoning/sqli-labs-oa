@@ -4,8 +4,8 @@ if (!defined('SQLI_MALL')) { die('forbidden'); }
 return [
   'title' => '人事系统登录',
   'desc'  => '老版人事系统登录（GBK 编码），输入经 addslashes 转义。',
-  'method' => 'GET',
-  'form' => ['method' => 'GET', 'fields' => array (
+  'method' => 'POST',
+  'form' => ['method' => 'POST', 'fields' => array (
   'uname' => '账号',
   'passwd' => '密码',
 ), 'submit' => '登 录'],
