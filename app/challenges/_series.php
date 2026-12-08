@@ -62,7 +62,10 @@ function series_def($opts)
             $col   = $meta['secret_col'];
 
             // 尝试次数统计（走 challenges 库）
-            if (isset($_GET['id'])) {
+            // 演示模式：存在 app/data/demo_mode.flag 时不计数、不重置，
+            // 便于 sqlmap 反复探测（否则每关几十个请求立刻超限，随机表名会被换掉）
+            $demoMode = file_exists(__DIR__ . '/../data/demo_mode.flag');
+            if (isset($_GET['id']) && !$demoMode) {
                 $app->q("UPDATE challenges.$table SET tryy=tryy+1 WHERE id=1");
                 $r = $app->fetch_row($app->q("SELECT tryy FROM challenges.$table WHERE id=1"));
                 $tryy = $r ? (int)$r[0] : 0;

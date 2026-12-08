@@ -309,7 +309,7 @@ code {
 .result-row { display: flex; padding: 9px 16px; border-bottom: 1px solid #f4f6f9; }
 .result-row:last-child { border-bottom: none; }
 .result-label { width: 104px; flex-shrink: 0; color: var(--muted); font-size: 13px; }
-.result-value { font-weight: 600; font-size: 13.5px; word-break: break-all; }
+.result-value { font-weight: 600; font-size: 13.5px; word-break: break-all; white-space: pre-wrap; }
 
 .result-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 9px; }
 .result-table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
@@ -317,14 +317,14 @@ code {
   background: #fafbfc; text-align: left; font-weight: 500; color: var(--muted);
   font-size: 12.5px; padding: 9px 16px; border-bottom: 1px solid var(--line); white-space: nowrap;
 }
-.result-table td { padding: 9px 16px; border-bottom: 1px solid #f4f6f9; }
+.result-table td { padding: 9px 16px; border-bottom: 1px solid #f4f6f9; white-space: pre-wrap; }
 .result-table tr:last-child td { border-bottom: none; }
 .result-table tbody tr:hover { background: #fafbfc; }
 
 .sys-note {
   background: #fff8f0; border: 1px solid #fbd9b0; border-left: 3px solid #f59e0b;
   border-radius: 7px; padding: 10px 14px; font-size: 13px; color: #7c2d12;
-  max-width: 760px; word-break: break-all; font-family: Consolas, Monaco, monospace;
+  max-width: 760px; word-break: break-all; white-space: pre-wrap; font-family: Consolas, Monaco, monospace;
 }
 .sys-info { font-size: 13.5px; color: #475467; }
 .sys-info + .sys-info { margin-top: 6px; }
